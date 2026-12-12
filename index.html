@@ -3,213 +3,376 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Daily POV - Mỗi ngày một góc nhìn, mỗi hành trình một câu chuyện.">
-<title>Nguyen Binh Official | Daily POV</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nguyen Binh Official - Daily POV">
+<meta name="theme-color" content="#090909">
+<title>NGUYEN BINH OFFICIAL | DAILY POV</title>
 <style>
-:root {
-  --gold: #d4af37;
-  --dark: #090909;
-  --panel: #151515;
+:root{
+--gold:#d4af37;
+--bg:#090909;
+--card:#151515;
+--muted:#aaa;
 }
-* {
-  box-sizing: border-box;
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
+margin:0;
+background:var(--bg);
+color:#fff;
+font-family:Arial,sans-serif;
+line-height:1.7;
 }
-html {
-  scroll-behavior: smooth;
+a{color:inherit;text-decoration:none}
+header{
+position:sticky;
+top:0;
+z-index:100;
+background:#090909f5;
+border-bottom:1px solid #333;
 }
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: var(--dark);
-  color: white;
-  line-height: 1.6;
+nav{
+max-width:1200px;
+margin:auto;
+padding:18px;
+display:flex;
+justify-content:space-between;
+align-items:center;
 }
-header {
-  padding: 20px;
-  text-align: center;
-  border-bottom: 1px solid #333;
-  color: var(--gold);
-  font-weight: bold;
-  letter-spacing: 3px;
+.brand{
+color:var(--gold);
+font-weight:bold;
+letter-spacing:2px;
+font-size:13px;
 }
-.hero {
-  text-align: center;
-  padding: 65px 20px;
-  background: radial-gradient(ellipse at top, #302719, #090909 70%);
+.menu{
+background:none;
+color:var(--gold);
+border:1px solid #555;
+border-radius:6px;
+padding:8px 14px;
+font-size:20px;
+cursor:pointer;
 }
-.logo {
-  width: 100px;
-  height: 100px;
-  border: 2px solid var(--gold);
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  margin: auto;
-  font-size: 36px;
-  font-weight: bold;
-  color: var(--gold);
+.links{
+display:none;
+padding:15px 20px;
+background:#111;
 }
-.eyebrow {
-  color: var(--gold);
-  letter-spacing: 4px;
-  font-size: 12px;
-  margin-top: 25px;
+.links.open{display:grid;gap:15px}
+.links a:hover{color:var(--gold)}
+.hero{
+min-height:75vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:60px 20px;
+background:
+radial-gradient(ellipse at top,#40351d,transparent 65%),
+linear-gradient(135deg,#080808,#171717,#080808);
 }
-h1 {
-  font-size: clamp(44px, 10vw, 85px);
-  letter-spacing: 5px;
-  margin: 10px 0;
+.logo{
+width:110px;
+height:110px;
+display:grid;
+place-items:center;
+border:2px solid var(--gold);
+border-radius:50%;
+color:var(--gold);
+font-size:40px;
+font-weight:bold;
+box-shadow:0 0 45px #d4af3720;
 }
-h2 {
-  color: var(--gold);
-  text-align: center;
+.eyebrow{
+font-size:11px;
+letter-spacing:5px;
+color:var(--gold);
+margin-top:30px;
 }
-.slogan {
-  color: #d4af37;
-  max-width: 600px;
-  margin: 15px auto 30px;
+h1{
+font-size:clamp(45px,10vw,100px);
+letter-spacing:6px;
+line-height:1.1;
+margin:15px 0;
 }
-.btn {
-  display: inline-block;
-  background: var(--gold);
-  color: #000;
-  padding: 14px 24px;
-  border-radius: 6px;
-  text-decoration: none;
-  font-weight: bold;
+.hero p{color:#d6c69b}
+.btn{
+display:inline-block;
+background:var(--gold);
+color:#080808;
+font-weight:bold;
+padding:14px 24px;
+border-radius:8px;
+margin:12px 0;
 }
-section {
-  max-width: 1000px;
-  margin: auto;
-  padding: 35px 20px;
+section{
+max-width:1150px;
+margin:auto;
+padding:60px 20px;
 }
-.grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 15px;
+.heading{
+color:var(--gold);
+letter-spacing:3px;
+text-align:center;
+font-size:25px;
 }
-.card {
-  background: var(--panel);
-  padding: 30px 12px;
-  border: 1px solid #292929;
-  border-radius: 12px;
-  text-align: center;
+.subtitle{
+text-align:center;
+color:var(--muted);
+margin-bottom:30px;
 }
-.card h3 {
-  color: var(--gold);
+.grid{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:14px;
 }
-.card p {
-  color: #aaa;
-  font-size: 14px;
+.card{
+background:linear-gradient(145deg,#1b1b1b,#101010);
+border:1px solid #333;
+border-radius:15px;
+padding:25px 15px;
+text-align:center;
+transition:.3s;
 }
-.symbol {
-  font-size: 35px;
+.card:hover{
+border-color:var(--gold);
+transform:translateY(-4px);
 }
-.about {
-  text-align: center;
-  color: #ccc;
+.card h3{color:var(--gold);font-size:17px}
+.card p{font-size:13px;color:var(--muted)}
+.symbol{font-size:34px}
+.quote{
+text-align:center;
+background:#15130e;
+border-left:3px solid var(--gold);
+padding:35px 20px;
+font-size:21px;
+font-style:italic;
+color:#e6d6a3;
 }
-.social {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 12px;
+.video-grid{
+display:grid;
+gap:20px;
 }
-.social span {
-  border: 1px solid var(--gold);
-  color: var(--gold);
-  padding: 10px 16px;
-  border-radius: 6px;
+.video-card{
+border:1px solid #333;
+border-radius:12px;
+overflow:hidden;
+background:#151515;
 }
-footer {
-  text-align: center;
-  color: #888;
-  padding: 30px 15px;
-  border-top: 1px solid #333;
-  font-size: 13px;
+.thumbnail{
+aspect-ratio:16/9;
+display:grid;
+place-items:center;
+background:linear-gradient(135deg,#302718,#111);
+color:var(--gold);
+font-size:40px;
 }
-@media(min-width: 800px) {
-  .grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
+.video-info{padding:20px}
+.video-info h3{margin:0;color:var(--gold)}
+.video-info p{color:#aaa;font-size:14px}
+.about{text-align:center;max-width:700px}
+.social{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+}
+.social-item{
+padding:16px;
+text-align:center;
+border:1px solid #444;
+border-radius:8px;
+}
+.social-item small{
+display:block;
+color:#aaa;
+}
+#posts article{
+border:1px solid #333;
+border-radius:12px;
+padding:20px;
+margin-bottom:15px;
+background:#151515;
+}
+#posts h3{color:var(--gold)}
+footer{
+text-align:center;
+padding:40px 20px;
+border-top:1px solid #333;
+color:#888;
+font-size:13px;
+}
+@media(min-width:800px){
+.grid{grid-template-columns:repeat(4,1fr)}
+.video-grid{grid-template-columns:repeat(3,1fr)}
+.social{grid-template-columns:repeat(4,1fr)}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+.card{transition:none}
 }
 </style>
 </head>
 <body>
-
-<header>NGUYEN BINH OFFICIAL</header>
+<header>
+<nav>
+<a class="brand" href="#home">NGUYEN BINH OFFICIAL</a>
+<button class="menu" id="menu" aria-label="Mở menu" aria-expanded="false">☰</button>
+</nav>
+<div class="links" id="links">
+<a href="#home">Trang chủ</a>
+<a href="#journey">Hành trình</a>
+<a href="#videos">Video</a>
+<a href="#blog">Blog cuộc sống</a>
+<a href="#about">Giới thiệu</a>
+<a href="#social">Kết nối</a>
+</div>
+</header>
 
 <main>
-<div class="hero">
-  <div class="logo">NB</div>
-  <p class="eyebrow">WELCOME TO MY WORLD</p>
-  <h1>DAILY POV</h1>
-  <p class="slogan">
-    Mỗi ngày một góc nhìn,<br>
-    mỗi hành trình một câu chuyện.
-  </p>
-  <a class="btn" href="#journey">
-    KHÁM PHÁ HÀNH TRÌNH
-  </a>
+<div class="hero" id="home">
+<div class="logo">NB</div>
+<div class="eyebrow">WELCOME TO MY WORLD</div>
+<h1>DAILY POV</h1>
+<p>Mỗi ngày một góc nhìn.<br>Mỗi hành trình một câu chuyện.</p>
+<a class="btn" href="#journey">KHÁM PHÁ HÀNH TRÌNH</a>
 </div>
 
 <section id="journey">
-  <h2>MY JOURNEY</h2>
-  <div class="grid">
-
-    <article class="card">
-      <div class="symbol">🚘</div>
-      <h3>Daily Driving</h3>
-      <p>Những cung đường mỗi ngày.</p>
-    </article>
-
-    <article class="card">
-      <div class="symbol">📅</div>
-      <h3>365 Days</h3>
-      <p>Hành trình 365 ngày.</p>
-    </article>
-
-    <article class="card">
-      <div class="symbol">🎬</div>
-      <h3>Video & Vlog</h3>
-      <p>Lưu giữ từng khoảnh khắc.</p>
-    </article>
-
-    <article class="card">
-      <div class="symbol">☕</div>
-      <h3>Life & Chill</h3>
-      <p>Những điều giản dị trong cuộc sống.</p>
-    </article>
-
-  </div>
-</section>
-
-<section class="about">
-  <h2>ABOUT ME</h2>
-  <p>
-    Tôi là Nguyễn Bình. Daily POV là nơi
-    chia sẻ những góc nhìn chân thực về
-    cuộc sống, những hành trình và những
-    khoảnh khắc đáng nhớ mỗi ngày.
-  </p>
+<h2 class="heading">MY JOURNEY</h2>
+<p class="subtitle">Sống trọn từng khoảnh khắc</p>
+<div class="grid">
+<a class="card" href="#videos">
+<div class="symbol">🚘</div>
+<h3>Daily Driving</h3>
+<p>Những cung đường mỗi ngày.</p>
+</a>
+<a class="card" href="#videos">
+<div class="symbol">📅</div>
+<h3>365 Days</h3>
+<p>Hành trình 365 ngày.</p>
+</a>
+<a class="card" href="#videos">
+<div class="symbol">🎬</div>
+<h3>Video & Vlog</h3>
+<p>Lưu giữ từng khoảnh khắc.</p>
+</a>
+<a class="card" href="#blog">
+<div class="symbol">☕</div>
+<h3>Life & Chill</h3>
+<p>Những điều giản dị.</p>
+</a>
+</div>
 </section>
 
 <section>
-  <h2>CONNECT WITH ME</h2>
-  <div class="social">
-    <span>TikTok</span>
-    <span>Facebook</span>
-    <span>YouTube</span>
-    <span>Instagram</span>
-  </div>
+<div class="quote">
+"Cuộc sống không chỉ là đích đến, mà còn là những khoảnh khắc trên hành trình."
+</div>
+</section>
+
+<section id="videos">
+<h2 class="heading">LATEST VIDEOS</h2>
+<p class="subtitle">Những câu chuyện qua từng thước phim</p>
+<div class="video-grid">
+<div class="video-card">
+<div class="thumbnail">🚘</div>
+<div class="video-info">
+<h3>Daily Driving</h3>
+<p>Video đang được cập nhật.</p>
+</div>
+</div>
+<div class="video-card">
+<div class="thumbnail">🎬</div>
+<div class="video-info">
+<h3>Daily Moments</h3>
+<p>Video đang được cập nhật.</p>
+</div>
+</div>
+<div class="video-card">
+<div class="thumbnail">🌅</div>
+<div class="video-info">
+<h3>Life & Chill</h3>
+<p>Video đang được cập nhật.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="blog">
+<h2 class="heading">LIFE JOURNAL</h2>
+<p class="subtitle">Góc nhìn và câu chuyện cuộc sống</p>
+<div id="posts">
+<article>
+<h3>Khởi đầu một hành trình mới</h3>
+<p>Daily POV là nơi lưu giữ những khoảnh khắc bình dị, chân thực và đáng nhớ trong cuộc sống.</p>
+</article>
+</div>
+</section>
+
+<section id="about" class="about">
+<div class="logo" style="margin:auto">NB</div>
+<h2 class="heading">ABOUT ME</h2>
+<p>Tôi là Nguyễn Bình, người sáng tạo nội dung Daily POV.</p>
+<p>Tôi muốn ghi lại những hành trình, những câu chuyện và những điều giản dị trong cuộc sống qua góc nhìn của chính mình.</p>
+</section>
+
+<section id="social">
+<h2 class="heading">CONNECT WITH ME</h2>
+<p class="subtitle">Kết nối cùng Daily POV</p>
+<div class="social">
+<div class="social-item">TikTok<small>Sắp kết nối</small></div>
+<div class="social-item">Facebook<small>Sắp kết nối</small></div>
+<div class="social-item">YouTube<small>Sắp kết nối</small></div>
+<div class="social-item">Instagram<small>Sắp kết nối</small></div>
+</div>
 </section>
 </main>
 
 <footer>
-  © 2026 Nguyen Binh Official
-  <br>DAILY POV — MY LIFE, MY JOURNEY.
+<p style="color:#d4af37;letter-spacing:3px">NGUYEN BINH OFFICIAL</p>
+<p>DAILY POV — MY LIFE, MY JOURNEY.</p>
+<p>© 2026 Nguyen Binh Official</p>
 </footer>
 
+<script>
+const menu=document.getElementById('menu');
+const links=document.getElementById('links');
+menu.addEventListener('click',()=>{
+const open=links.classList.toggle('open');
+menu.setAttribute('aria-expanded',String(open));
+});
+links.querySelectorAll('a').forEach(a=>{
+a.addEventListener('click',()=>{
+links.classList.remove('open');
+menu.setAttribute('aria-expanded','false');
+});
+});
+
+async function loadPosts(){
+try{
+const response=await fetch('./posts.json',{cache:'no-cache'});
+if(!response.ok)return;
+const posts=await response.json();
+if(!Array.isArray(posts)||!posts.length)return;
+const container=document.getElementById('posts');
+container.replaceChildren();
+posts.forEach(post=>{
+const article=document.createElement('article');
+const title=document.createElement('h3');
+const content=document.createElement('p');
+title.textContent=post.title||'';
+content.textContent=post.content||'';
+article.append(title,content);
+container.append(article);
+});
+}catch(error){
+// Giữ bài viết mặc định khi chưa có dữ liệu.
+}
+}
+loadPosts();
+</script>
 </body>
 </html>
