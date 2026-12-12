@@ -3,292 +3,699 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Nguyen Binh Official | Daily POV</title>
-<link rel="icon" href="./C2EEF31E-617F-4FC4-9B1A-A7C0656BBC29.png">
+
+<meta name="description" content="Daily POV - Mỗi ngày một góc nhìn, mỗi hành trình một câu chuyện.">
+
+<meta name="theme-color" content="#080808">
+
+<meta property="og:title" content="Nguyen Binh Official | Daily POV">
+<meta property="og:description" content="Life • Driving • Journey • Daily POV">
+<meta property="og:url" content="https://nguyenbinh38.github.io/nguyenbinhofficial/">
+<meta property="og:type" content="website">
+
+<link rel="canonical" href="https://nguyenbinh38.github.io/nguyenbinhofficial/">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
 <style>
+
 :root {
-  --gold: #d4af37;
-  --dark: #090909;
+    --gold: #d4af37;
+    --black: #080808;
+    --gray: #151515;
+    --white: #ffffff;
 }
-* {box-sizing:border-box;}
-html {scroll-behavior:smooth;}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
 body {
-  margin:0;
-  background:var(--dark);
-  color:white;
-  font-family:Arial,sans-serif;
-  line-height:1.6;
+    background: var(--black);
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
 }
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* HEADER */
+
 header {
-  position:sticky;
-  top:0;
-  z-index:100;
-  background:#090909f5;
-  border-bottom:1px solid #333;
-  padding:18px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 18px 6%;
+    background: rgba(8,8,8,0.94);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #d4af3730;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
-.nav {
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  max-width:1200px;
-  margin:auto;
-}
+
 .brand {
-  color:var(--gold);
-  font-size:14px;
-  font-weight:bold;
-  letter-spacing:2px;
+    color: var(--gold);
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 2px;
 }
-button {
-  background:transparent;
-  color:var(--gold);
-  border:1px solid var(--gold);
-  border-radius:8px;
-  padding:10px 15px;
-  font-size:22px;
-  cursor:pointer;
+
+.menu-button {
+    color: var(--gold);
+    font-size: 24px;
+    background: none;
+    border: none;
+    cursor: pointer;
 }
-nav {display:none;padding-top:15px;}
-nav.open {display:block;}
+
+nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #101010;
+    padding: 20px;
+}
+
+nav.active {
+    display: block;
+}
+
 nav a {
-  display:block;
-  color:white;
-  padding:10px;
-  text-decoration:none;
+    display: block;
+    padding: 12px;
+    text-align: center;
+    color: var(--gold);
 }
+
+/* HERO */
+
 .hero {
-  min-height:85vh;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  padding:50px 20px;
-  background:radial-gradient(
-    ellipse at top,#42351b,#090909 75%
-  );
+    min-height: 100vh;
+    padding: 110px 20px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.35),
+            rgba(0,0,0,0.95)
+        ),
+        url('https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1920&q=85');
+    background-size: cover;
+    background-position: center;
 }
+
 .logo {
-  width:170px;
-  height:170px;
-  object-fit:cover;
-  border-radius:50%;
-  box-shadow:0 0 35px #d4af3740;
+    width: 110px;
+    height: 110px;
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 45px;
+    font-weight: bold;
+    color: var(--gold);
+    background: rgba(0,0,0,0.65);
+    box-shadow: 0 0 35px #d4af3740;
+    margin-bottom: 28px;
 }
-.eyebrow {
-  color:var(--gold);
-  letter-spacing:4px;
-  font-size:12px;
-  margin-top:30px;
+
+.welcome {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
 }
-h1 {
-  font-size:clamp(42px,9vw,90px);
-  letter-spacing:5px;
-  margin:15px 0;
+
+.hero h1 {
+    font-size: clamp(48px, 10vw, 100px);
+    font-weight: 900;
+    letter-spacing: 5px;
+    line-height: 1.2;
+    background: linear-gradient(
+        120deg,
+        #a67c00,
+        #fff1a8,
+        #d4af37
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
 }
-.hero p {color:#e7d6ab;}
-.btn {
-  display:inline-block;
-  background:var(--gold);
-  color:black;
-  text-decoration:none;
-  font-weight:bold;
-  padding:15px 25px;
-  border-radius:8px;
-  margin-top:20px;
+
+.hero p {
+    color: #dddddd;
+    max-width: 550px;
+    margin: 22px 0 30px;
+    font-size: 16px;
 }
+
+.gold-button {
+    display: inline-block;
+    padding: 15px 26px;
+    border-radius: 8px;
+    background: linear-gradient(
+        135deg,
+        #d4af37,
+        #f2d675
+    );
+    color: #080808;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.gold-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 25px #d4af3750;
+}
+
+/* SECTIONS */
+
 section {
-  padding:65px 20px;
-  max-width:1200px;
-  margin:auto;
-  scroll-margin-top:80px;
+    padding: 65px 6%;
 }
-h2 {
-  text-align:center;
-  color:var(--gold);
-  letter-spacing:3px;
+
+.section-title {
+    text-align: center;
+    color: var(--gold);
+    font-size: 25px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
 }
-.subtitle {
-  text-align:center;
-  color:#aaa;
-  margin-bottom:30px;
+
+.section-description {
+    text-align: center;
+    color: #aaaaaa;
+    font-size: 14px;
+    margin-bottom: 35px;
 }
-.grid {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:15px;
+
+/* SOCIAL MEDIA */
+
+.social-grid {
+    max-width: 850px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
 }
-.card {
-  display:block;
-  background:#141414;
-  border:1px solid #38301e;
-  border-radius:14px;
-  padding:25px 12px;
-  text-align:center;
-  color:white;
-  text-decoration:none;
+
+.social {
+    min-height: 110px;
+    padding: 20px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #141414;
+    border: 1px solid #d4af3735;
+    border-radius: 14px;
+    transition: 0.3s;
 }
-.card span {font-size:32px;}
-.card h3 {color:var(--gold);}
-.card p {font-size:14px;color:#aaa;}
-.card:hover {border-color:var(--gold);}
-.about {text-align:center;}
-.about p {max-width:650px;margin:20px auto;}
+
+.social i {
+    font-size: 32px;
+}
+
+.social span {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.social small {
+    color: #aaaaaa;
+    font-size: 10px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.social:hover {
+    border-color: var(--gold);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px #d4af3720;
+}
+
+.facebook i {
+    color: #1877f2;
+}
+
+.tiktok i {
+    color: #ffffff;
+    text-shadow: -2px 0 #25f4ee,
+                 2px 0 #fe2c55;
+}
+
+.youtube i {
+    color: #ff0000;
+}
+
+.instagram i {
+    background: linear-gradient(
+        45deg,
+        #feda75,
+        #fa7e1e,
+        #d62976,
+        #962fbf,
+        #4f5bd5
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.threads i,
+.twitter i {
+    color: #ffffff;
+}
+
+/* JOURNEY */
+
+.journey {
+    background: #101010;
+}
+
+.content-grid {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.content-card {
+    padding: 30px 15px;
+    background: #181818;
+    border: 1px solid #d4af3725;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.content-card i {
+    color: var(--gold);
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+
+.content-card h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.content-card p {
+    font-size: 13px;
+    color: #aaaaaa;
+}
+
+/* ABOUT */
+
+.about {
+    text-align: center;
+}
+
+.about p {
+    max-width: 650px;
+    margin: 20px auto;
+    color: #bbbbbb;
+}
+
+/* FOOTER */
+
 footer {
-  border-top:1px solid #333;
-  padding:40px 20px;
-  text-align:center;
-  color:#aaa;
+    border-top: 1px solid #d4af3730;
+    text-align: center;
+    padding: 35px 20px;
+    background: #050505;
 }
-@media(min-width:800px) {
-  .grid {grid-template-columns:repeat(4,1fr);}
+
+.footer-brand {
+    color: var(--gold);
+    font-size: 16px;
+    letter-spacing: 2px;
+    font-weight: bold;
 }
-</style>
-<style>
-.hero {
-  background: linear-gradient(
-    to bottom,
-    rgba(0,0,0,0.35),
-    rgba(0,0,0,0.45),
-    #090909
-  ), url("1A8104FB-892C-4D79-96AD-5692C9100507.png") center/cover no-repeat !important;
+
+.footer-icons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+    margin: 25px 0;
 }
+
+.footer-icons a {
+    color: var(--gold);
+    font-size: 21px;
+}
+
+footer p {
+    color: #777777;
+    font-size: 12px;
+}
+
+@media (min-width: 768px) {
+    .social-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .content-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .brand {
+        font-size: 19px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
+
 </style>
 </head>
+
 <body>
 
+<!-- HEADER -->
+
 <header>
-<div class="nav">
-<div class="brand">NGUYEN BINH OFFICIAL</div>
-<button aria-label="Mở menu" aria-expanded="false" onclick="const n=document.getElementById('menu');this.setAttribute('aria-expanded',n.classList.toggle('open'))">☰</button>
-</div>
-<nav id="menu">
-<a href="#home">Trang chủ</a>
-<a href="#journey">Hành trình</a>
-<a href="#videos">Video</a>
-<a href="#about">Giới thiệu</a>
-<a href="#connect">Kết nối</a>
-<a href="videos.html">THƯ VIỆN VIDEO</a>
-</nav>
+    <a href="#home" class="brand">
+        NGUYEN BINH OFFICIAL
+    </a>
+
+    <button class="menu-button"
+        onclick="toggleMenu()"
+        aria-label="Mở menu"
+        aria-expanded="false"
+        aria-controls="menu">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav id="menu">
+        <a href="#home">Trang chủ</a>
+        <a href="#social">Mạng xã hội</a>
+        <a href="#journey">Hành trình</a>
+        <a href="#about">Giới thiệu</a>
+    </nav>
 </header>
 
-<div class="hero" id="home">
-<img class="logo"
-src="./C2EEF31E-617F-4FC4-9B1A-A7C0656BBC29.png"
-alt="Nguyen Binh Official">
-<div class="eyebrow">WELCOME TO MY WORLD</div>
-<h1>DAILY POV</h1>
-<p>Mỗi ngày một góc nhìn.<br>
-Mỗi hành trình một câu chuyện.</p>
-<a class="btn" href="#journey">KHÁM PHÁ HÀNH TRÌNH</a>
-</div>
+<!-- HOME -->
 
-<section id="journey">
-<h2>MY JOURNEY</h2>
-<p class="subtitle">Sống trọn từng khoảnh khắc</p>
-<div class="grid">
+<section class="hero" id="home">
 
-<div class="card">
-<span>🚘</span>
-<h3>Driving POV</h3>
-<p>Những cung đường mỗi ngày</p>
-</div>
+    <div class="logo">NB</div>
 
-<div class="card">
-<span>📅</span>
-<h3>365 Days</h3>
-<p>Hành trình 365 ngày</p>
-</div>
+    <div class="welcome">
+        WELCOME TO MY WORLD
+    </div>
 
-<div class="card">
-<span>❤️</span>
-<h3>Family</h3>
-<p>Những khoảnh khắc yêu thương</p>
-</div>
+    <h1>DAILY POV</h1>
 
-<div class="card">
-<span>🎬</span>
-<h3>Daily Life</h3>
-<p>Câu chuyện cuộc sống</p>
-</div>
+    <p>
+        Mỗi ngày một góc nhìn,<br>
+        mỗi hành trình một câu chuyện.
+    </p>
 
-</div>
+    <a href="#social" class="gold-button">
+        KHÁM PHÁ HÀNH TRÌNH
+        <i class="fa-solid fa-arrow-down"></i>
+    </a>
+
 </section>
 
-<section id="videos">
-<h2>LATEST VIDEOS</h2>
-<p class="subtitle">Khám phá những video mới</p>
-<div class="grid">
-<a class="card"
-href="https://www.tiktok.com/@pov1992.everyday">
-<span>♪</span>
-<h3>TikTok</h3>
-<p>Xem video trên kênh</p>
-</a>
-<a class="card"
-href="https://www.youtube.com/@Ng.BinhOfficial">
-<span>▶</span>
-<h3>YouTube</h3>
-<p>Khám phá video</p>
-</a>
-</div>
+<!-- SOCIAL MEDIA -->
+
+<section id="social">
+
+    <h2 class="section-title">
+        CONNECT WITH ME
+    </h2>
+
+    <p class="section-description">
+        Kết nối với tôi trên các nền tảng
+    </p>
+
+    <div class="social-grid">
+
+        <!-- FACEBOOK -->
+
+        <a class="social facebook"
+           href="https://www.facebook.com/share/197iYmob8X/?mibextid=wwXIfr"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <i class="fa-brands fa-facebook"></i>
+            <span>Facebook</span>
+            <small>Nguyen Binh Official</small>
+
+        </a>
+
+        <!-- TIKTOK -->
+
+        <a class="social tiktok"
+           href="https://www.tiktok.com/@pov1992.everyday"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <i class="fa-brands fa-tiktok"></i>
+            <span>TikTok</span>
+            <small>@pov1992.everyday</small>
+
+        </a>
+
+        <!-- YOUTUBE -->
+
+        <a class="social youtube"
+           href="https://www.youtube.com/@Ng.BinhOfficial"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <i class="fa-brands fa-youtube"></i>
+            <span>YouTube</span>
+            <small>@Ng.BinhOfficial</small>
+
+        </a>
+
+        <!-- INSTAGRAM -->
+
+        <a class="social instagram"
+           href="https://www.instagram.com/binhhermes/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <i class="fa-brands fa-instagram"></i>
+            <span>Instagram</span>
+            <small>@binhhermes</small>
+
+        </a>
+
+        <!-- THREADS -->
+
+        <a class="social threads"
+           href="https://www.threads.com/@binhhermes"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <i class="fa-brands fa-threads"></i>
+            <span>Threads</span>
+            <small>@binhhermes</small>
+
+        </a>
+
+        <!-- X -->
+
+        <a class="social twitter"
+           href="https://x.com/official22609"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <i class="fa-brands fa-x-twitter"></i>
+            <span>X</span>
+            <small>@official22609</small>
+
+        </a>
+
+    </div>
+
 </section>
+
+<!-- JOURNEY -->
+
+<section class="journey" id="journey">
+
+    <h2 class="section-title">
+        MY JOURNEY
+    </h2>
+
+    <p class="section-description">
+        Ghi lại những khoảnh khắc đời thường
+    </p>
+
+    <div class="content-grid">
+
+        <div class="content-card">
+            <i class="fa-solid fa-car"></i>
+            <h3>Daily Driving</h3>
+            <p>Những cung đường và trải nghiệm sau tay lái.</p>
+        </div>
+
+        <div class="content-card">
+            <i class="fa-solid fa-calendar-days"></i>
+            <h3>365 Days</h3>
+            <p>365 ngày, 365 góc nhìn về cuộc sống.</p>
+        </div>
+
+        <div class="content-card">
+            <i class="fa-solid fa-video"></i>
+            <h3>Video & Vlog</h3>
+            <p>Lưu giữ những khoảnh khắc đáng nhớ.</p>
+        </div>
+
+        <div class="content-card">
+            <i class="fa-solid fa-mug-hot"></i>
+            <h3>Life & Chill</h3>
+            <p>Sống chậm, cảm nhận và tận hưởng.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
 
 <section class="about" id="about">
-<h2>ABOUT ME</h2>
-<img class="logo"
-src="./C2EEF31E-617F-4FC4-9B1A-A7C0656BBC29.png"
-alt="Logo NB">
-<h3>NGUYEN BINH OFFICIAL</h3>
-<p>Ghi lại những hành trình, những câu chuyện
-và những khoảnh khắc bình dị trong cuộc sống
-qua góc nhìn của chính mình.</p>
+
+    <h2 class="section-title">
+        ABOUT ME
+    </h2>
+
+    <p>
+        Tôi là Nguyễn Bình. Daily POV là nơi
+        ghi lại những hành trình, trải nghiệm
+        và những khoảnh khắc chân thực
+        trong cuộc sống thường ngày.
+    </p>
+
+    <p>
+        Không cần một cuộc sống hoàn hảo,
+        chỉ cần mỗi ngày đều có một điều
+        đáng để nhớ.
+    </p>
+
+    <a href="#social" class="gold-button">
+        FOLLOW MY JOURNEY
+    </a>
+
 </section>
 
-<section id="connect">
-<h2>CONNECT WITH ME</h2>
-<p class="subtitle">Kết nối cùng Daily POV</p>
-<div class="grid">
-
-<a class="card"
-href="https://www.tiktok.com/@pov1992.everyday">
-<span>♪</span>
-<h3>TikTok</h3>
-<p>Theo dõi ngay</p>
-</a>
-
-<a class="card"
-href="https://www.facebook.com/share/197iYmob8X/?mibextid=wwXIfr">
-<span>f</span>
-<h3>Facebook</h3>
-<p>Kết nối ngay</p>
-</a>
-
-<a class="card"
-href="https://www.youtube.com/@Ng.BinhOfficial">
-<span>▶</span>
-<h3>YouTube</h3>
-<p>Đăng ký kênh</p>
-</a>
-
-<div class="card">
-<span>◎</span>
-<h3>Instagram</h3>
-<p>Sắp kết nối</p>
-</div>
-
-</div>
-</section>
+<!-- FOOTER -->
 
 <footer>
-<p style="color:#d4af37">
-NGUYEN BINH OFFICIAL
-</p>
-<p>DAILY POV — MY LIFE, MY JOURNEY.</p>
-<p>© 2026 Daily POV</p>
+
+    <div class="footer-brand">
+        NGUYEN BINH OFFICIAL
+    </div>
+
+    <div class="footer-icons">
+
+        <a href="https://www.facebook.com/share/197iYmob8X/?mibextid=wwXIfr"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Facebook">
+            <i class="fa-brands fa-facebook"></i>
+        </a>
+
+        <a href="https://www.tiktok.com/@pov1992.everyday"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="TikTok">
+            <i class="fa-brands fa-tiktok"></i>
+        </a>
+
+        <a href="https://www.youtube.com/@Ng.BinhOfficial"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+        </a>
+
+        <a href="https://www.instagram.com/binhhermes/"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="https://www.threads.com/@binhhermes"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Threads">
+            <i class="fa-brands fa-threads"></i>
+        </a>
+
+        <a href="https://x.com/official22609"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="X">
+            <i class="fa-brands fa-x-twitter"></i>
+        </a>
+
+    </div>
+
+    <p>
+        © <span id="year">2026</span>
+        Nguyen Binh Official.
+        All rights reserved.
+    </p>
+
+    <p>Life • Driving • Journey • Daily POV</p>
+
 </footer>
+
+<script>
+
+const menu = document.getElementById("menu");
+const menuButton = document.querySelector(".menu-button");
+
+function toggleMenu() {
+    const isOpen = menu.classList.toggle("active");
+    menuButton.setAttribute("aria-expanded", isOpen);
+}
+
+document.querySelectorAll("nav a").forEach(link => {
+    link.addEventListener("click", () => {
+        menu.classList.remove("active");
+        menuButton.setAttribute("aria-expanded", "false");
+    });
+});
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
 
 </body>
 </html>
